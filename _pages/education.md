@@ -5,7 +5,7 @@ description: Education activities.
 toc: true
 toc_label: "Contents"
 toc_sticky: true
-last_modified_at: 2026-09-23 10:00:00 +0100
+last_modified_at: 2026-12-04 10:00:00 +0100
 ---
 
 This page summarises my education activities and provides information for prospective thesis/internship students.
@@ -14,10 +14,10 @@ This page summarises my education activities and provides information for prospe
 
 The following is a list of courses in which I have been involved in coordinating, giving lectures, labs, and/or assessment:
 
-- **2025**: Coordinator & Lecturer in *Objects in Programming* course ([CS](https://www.maastrichtuniversity.nl/education/bachelor/programmes/computer-science) / [DSAI](https://www.maastrichtuniversity.nl/education/bachelor/programmes/data-science-and-artificial-intelligence) Bachelor's programmes) at Maastricht University.
-- **2024 - 2026**: Lecturer & Co-coordinator in *Reinforcement Learning* course ([AI](https://curriculum.maastrichtuniversity.nl/education/partner-program-master/artificial-intelligence) Master's program) at Maastricht University.
-- **2019 - 2025**: Lecturer in *Intelligent Search & Games* course ([AI](https://curriculum.maastrichtuniversity.nl/education/partner-program-master/artificial-intelligence) Master's program) at Maastricht University.
-- **2024 - 2025/2026**: Project designer and examiner for *M2-1: AI and Machine Learning* project ([CS](https://curriculum.maastrichtuniversity.nl/education/bachelor/computer-science) Bachelor's program) at Maastricht University.
+- **2025 - 2026**: Coordinator & Lecturer in *Objects in Programming* course ([CS](https://www.maastrichtuniversity.nl/education/bachelor/programmes/computer-science) / [DSAI](https://www.maastrichtuniversity.nl/education/bachelor/programmes/data-science-and-artificial-intelligence) Bachelor's programmes) at Maastricht University.
+- **2024 - 2027**: Lecturer & Co-coordinator in *Reinforcement Learning* course ([AI](https://curriculum.maastrichtuniversity.nl/education/partner-program-master/artificial-intelligence) Master's program) at Maastricht University.
+- **2019 - 2026**: Lecturer in *Intelligent Search & Games* course ([AI](https://curriculum.maastrichtuniversity.nl/education/partner-program-master/artificial-intelligence) Master's program) at Maastricht University.
+- **2024 - 2027**: Project designer and examiner for *M2-1: AI and Machine Learning* project ([CS](https://curriculum.maastrichtuniversity.nl/education/bachelor/computer-science) Bachelor's program) at Maastricht University.
 - **2023 - 2024**: Lecturer in *Stochastic Decision Making* course ([AI](https://curriculum.maastrichtuniversity.nl/education/partner-program-master/artificial-intelligence) and [DSDM](https://curriculum.maastrichtuniversity.nl/education/partner-program-master/data-science-decision-making) Master's programs) at Maastricht University.
 - **2024**: Lecturer in *Introduction to Artificial Intelligence* course ([CS](https://curriculum.maastrichtuniversity.nl/education/bachelor/computer-science) Bachelor's program) at Maastricht University.
 - **2016 - 2019**: Assistant in *Advanced Concepts in Machine Learning* course (grading presentations and reports) at Maastricht University.
@@ -69,6 +69,7 @@ The following is a list of students for whom I have served (or am currently serv
 
 ### Ph.D. Thesis Students
 
+- [Soham Shejwalkar](https://www.linkedin.com/in/soham-shejwalkar-36ba26426/) *(2026 - current)*
 - [Cyrine Fekih](https://www.linkedin.com/in/cyrine-fekih/) *(2025 - current)*
 
 ### M.Sc. Thesis Students
@@ -102,7 +103,7 @@ The following is a list of students for whom I have served (or am currently serv
 ### B.Sc. Thesis Students
 
 - Gabriel Ise *(2026-2027)*
-- Jan Šebor *(2026-2027)*
+- Jan Šebor *(2026-2027)*: "Robustness of Game Balance Estimates with Monte-Carlo Tree Search"
 - Irina Iarlykanova *(2026)*: "Characterising and Detecting Confusion Vulnerabilities in Backend Web Applications"
 - Allen Mirzoyan *(2026)*: "Predictive Modelling of VALORANT Match Outcomes Under Composition, Map, and Play Environment Differences"
 - Marcel Pendyk *(2026)*: "Per-Game State Class Specialization for the Ludii General Game System"
